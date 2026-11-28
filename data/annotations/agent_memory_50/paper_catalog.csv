@@ -1,0 +1,51 @@
+﻿paper_id,title,year,source_url
+P8001,Personalizing Chatbot Communication with Associative Memory,2025,https://aclanthology.org/2025.ranlp-stud.8.pdf#page=1
+P8002,MemoryBank: Enhancing Large Language Models with Long-Term Memory,2024,https://arxiv.org/html/2305.10250#S4
+P8003,Evaluating Very Long-Term Conversational Memory of LLM Agents,2024,https://aclanthology.org/2024.acl-long.747.pdf#page=7
+P8004,LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory,2025,https://arxiv.org/html/2410.10813v2#S5.SS3
+P8005,In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents,2025,https://aclanthology.org/2025.acl-long.413.pdf#page=7
+P8006,Generative Agents: Interactive Simulacra of Human Behavior,2023,https://arxiv.org/abs/2304.03442
+P8007,MemGPT: Towards LLMs as Operating Systems,2023,https://arxiv.org/html/2310.08560v2#S3.SS2
+P8008,Reflexion: Language Agents with Verbal Reinforcement Learning,2023,https://arxiv.org/abs/2303.11366
+P8009,Voyager: An Open-Ended Embodied Agent with Large Language Models,2023,https://arxiv.org/abs/2305.16291
+P8010,ExpeL: LLM Agents Are Experiential Learners,2024,https://arxiv.org/html/2308.10144#S5.SS4
+P8011,Agent Workflow Memory,2024,https://arxiv.org/abs/2409.07429
+P8012,A-MEM: Agentic Memory for LLM Agents,2025,https://arxiv.org/html/2502.12110#S4.SS3
+P8013,Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory,2025,https://arxiv.org/abs/2504.19413
+P8014,Memory OS of AI Agent,2025,https://arxiv.org/abs/2506.06326
+P8015,Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions,2025,https://arxiv.org/abs/2507.05257
+P8016,MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks,2026,https://arxiv.org/abs/2602.16313
+P8017,Mem-α: Learning Memory Construction via Reinforcement Learning,2025,https://arxiv.org/abs/2509.25911
+P8018,MemGen: Weaving Generative Latent Memory for Self-Evolving Agents,2025,https://arxiv.org/abs/2509.24704
+P8019,SimpleMem: Efficient Lifelong Memory for LLM Agents,2026,https://arxiv.org/abs/2601.02553
+P8020,Zep: A Temporal Knowledge Graph Architecture for Agent Memory,2025,https://arxiv.org/abs/2501.13956
+P8021,HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models,2024,https://arxiv.org/abs/2405.14831
+P8022,From RAG to Memory: Non-Parametric Continual Learning for Large Language Models,2025,https://arxiv.org/abs/2502.14802
+P8023,RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval,2024,https://arxiv.org/abs/2401.18059
+P8024,Walking Down the Memory Maze: Beyond Context Limit through Interactive Reading,2023,https://arxiv.org/abs/2310.05029
+P8025,BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack,2024,https://arxiv.org/abs/2406.10149
+P8026,Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues,2026,https://arxiv.org/abs/2602.01313
+P8027,On Memory Construction and Retrieval for Personalized Conversational Agents,2025,https://arxiv.org/abs/2502.05589
+P8028,Hello Again! LLM-powered Personalized Agent for Long-term Dialogue,2025,https://aclanthology.org/2025.naacl-long.272.pdf#page=7
+P8029,MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents,2025,https://arxiv.org/html/2506.21605#S4.SS3
+P8030,Towards Lifelong Dialogue Agents via Timeline-based Memory Management,2025,https://arxiv.org/html/2406.10996v3#S3
+P8031,"Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects",2025,https://arxiv.org/html/2512.12818
+P8032,ACON: Optimizing Context Compression for Long-horizon LLM Agents,2025,https://arxiv.org/abs/2510.00615
+P8033,EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning,2026,https://aclanthology.org/2026.acl-long.2125/
+P8034,MAGMA: A Multi-Graph based Agentic Memory Architecture for AI Agents,2026,https://arxiv.org/abs/2601.03236
+P8035,Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning,2025,https://arxiv.org/abs/2508.19828
+P8036,Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory,2025,https://arxiv.org/abs/2504.07952
+P8037,Long-Term Agent Memory through Complementary Curation and Consolidation,2026,https://aclanthology.org/2026.findings-aacl.218/
+P8038,Chain-of-Memory: Lightweight Memory Construction with Dynamic Evolution for LLM Agents,2026,https://aclanthology.org/2026.acl-long.534/
+P8039,GRACE-Mem: Graph Retrieval with Agentic Curation of Evidence for Long-Term Conversational Memory,2026,https://aclanthology.org/2026.akbc-1.21/
+P8040,Memory-Driven Role-Playing: Evaluation and Enhancement of Persona Knowledge Utilization in LLMs,2026,https://aclanthology.org/2026.findings-acl.1175/
+P8041,"Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",2025,https://arxiv.org/abs/2504.14225
+P8042,"Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory",2025,https://arxiv.org/abs/2508.09736
+P8043,G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems,2025,https://arxiv.org/abs/2506.07398
+P8044,AgentOCR: Reimagining Agent History via Optical Self-Compression,2026,https://aclanthology.org/2026.acl-long.230/
+P8045,Sleep-time Compute: Beyond Inference Scaling at Test-time,2025,https://arxiv.org/abs/2504.13171
+P8046,Beyond Goldfish Memory: Long-Term Open-Domain Conversation,2022,https://aclanthology.org/2022.acl-long.356/
+P8047,MemSearcher: Iterative Memory Integration for Search Agent via End-to-End Reinforcement Learning,2026,https://aclanthology.org/2026.findings-acl.736/
+P8048,Convomem Benchmark: Why Your First 150 Conversations Don't Need RAG,2025,https://arxiv.org/abs/2511.10523
+P8049,Memp: Exploring Agent Procedural Memory,2026,https://aclanthology.org/2026.findings-acl.866/
+P8050,ExpeTrans: LLMs Are Experiential Transfer Learners,2025,https://aclanthology.org/2025.acl-long.520/

@@ -1,0 +1,461 @@
+[
+  {
+    "evidence_id": "E8001",
+    "paper_id": "P8001",
+    "claim_id": "C8001",
+    "section": "摘要给出原值（PDF 第 1 页）。实验条件与对照见第 5 节图 2（PDF 第 6 页）。",
+    "page": 1,
+    "quote": "from 16% to 57%",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8002",
+    "paper_id": "P8001",
+    "claim_id": "C8001",
+    "section": "第 5 节 Results 第一段和图 2，有对话历史且不限回答长度。",
+    "page": 6,
+    "quote": "Gemma 3 achieved an accuracy of 66%, while the chatbot pipeline achieved an accuracy of 61%.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8003",
+    "paper_id": "P8002",
+    "claim_id": "C8002",
+    "section": "第 4.2 节表 2，English 分组，Retrieval Acc. 与 Correctness 两列。",
+    "page": null,
+    "quote": "English · SiliconFriend BELLE: 0.814, 0.479 · SiliconFriend ChatGPT: 0.763, 0.716",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8004",
+    "paper_id": "P8003",
+    "claim_id": "C8003",
+    "section": "第 6.1 节表 3，Answer Prediction (F1 score) 的 Overall 列。",
+    "page": 7,
+    "quote": "Dialog · 5 · 38.8; Observation · 5 · 43.3",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8005",
+    "paper_id": "P8004",
+    "claim_id": "C8004",
+    "section": "第 5.3 节表 3，Value = Round 分组，Retrieval → Metrics@5 → Recall。",
+    "page": null,
+    "quote": "K = V · 0.582; K = V + fact · 0.644",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8006",
+    "paper_id": "P8005",
+    "claim_id": "C8005",
+    "section": "第 8.2 节表 2，LongMemEval 的 Recall@5 列。",
+    "page": 7,
+    "quote": "RAG · 54.3; + PR · 57.4",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8007",
+    "paper_id": "P8006",
+    "claim_id": "C8006",
+    "section": "Abstract",
+    "page": null,
+    "quote": "each contribute critically to the believability of agent behavior",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8008",
+    "paper_id": "P8007",
+    "claim_id": "C8007",
+    "section": "第 3.2.2 节和图 7，嵌套键值检索。",
+    "page": null,
+    "quote": "hit 0 percent accuracy by 3 nesting levels. […] MemGPT with GPT-4 on the other hand is unaffected with the number of nesting levels",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8009",
+    "paper_id": "P8008",
+    "claim_id": "C8008",
+    "section": "Abstract",
+    "page": null,
+    "quote": "Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80%.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8010",
+    "paper_id": "P8009",
+    "claim_id": "C8009",
+    "section": "Abstract",
+    "page": null,
+    "quote": "It obtains 3.3x more unique items",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8011",
+    "paper_id": "P8010",
+    "claim_id": "C8010",
+    "section": "第 5.4 节表 1，FEVER 成功率。",
+    "page": null,
+    "quote": "ReAct · 63 ± 0.4; ExpeL Transfer · 70 ± 0.7",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8012",
+    "paper_id": "P8011",
+    "claim_id": "C8011",
+    "section": "Abstract",
+    "page": null,
+    "quote": "24.6% and 51.1% relative success rate on Mind2Web and WebArena",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8013",
+    "paper_id": "P8012",
+    "claim_id": "C8012",
+    "section": "第 4.3 节的表 2，DialSim 的 F1 列。",
+    "page": null,
+    "quote": "LoCoMo · 2.55; MemGPT · 1.18; A-Mem · 3.45",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8014",
+    "paper_id": "P8013",
+    "claim_id": "C8013",
+    "section": "Abstract",
+    "page": null,
+    "quote": "Mem0 attains a 91% lower p95 latency and saves more than 90% token cost",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8015",
+    "paper_id": "P8014",
+    "claim_id": "C8014",
+    "section": "Abstract",
+    "page": null,
+    "quote": "an average improvement of 49.11% on F1 and 46.18% on BLEU-1 over the baselines on GPT-4o-mini",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8016",
+    "paper_id": "P8015",
+    "claim_id": "C8015",
+    "section": "Abstract",
+    "page": null,
+    "quote": "current methods fall short of mastering all four competencies",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8017",
+    "paper_id": "P8016",
+    "claim_id": "C8016",
+    "section": "Abstract",
+    "page": null,
+    "quote": "agents with near-saturated performance on existing long-context memory benchmarks like LoCoMo perform poorly in our agentic setting",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8018",
+    "paper_id": "P8017",
+    "claim_id": "C8017",
+    "section": "Abstract",
+    "page": null,
+    "quote": "maximum length of 30k tokens, our agents exhibit remarkable generalization to sequences exceeding 400k tokens",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8019",
+    "paper_id": "P8018",
+    "claim_id": "C8018",
+    "section": "Abstract",
+    "page": null,
+    "quote": "surpasses leading external memory systems such as ExpeL and AWM by up to 38.22%",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8020",
+    "paper_id": "P8019",
+    "claim_id": "C8019",
+    "section": "Abstract",
+    "page": null,
+    "quote": "average F1 improvement of 26.4% in LoCoMo while reducing inference-time token consumption by up to 30-fold",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8021",
+    "paper_id": "P8020",
+    "claim_id": "C8020",
+    "section": "Abstract",
+    "page": null,
+    "quote": "Zep demonstrates superior performance (94.8% vs 93.4%).",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8022",
+    "paper_id": "P8021",
+    "claim_id": "C8021",
+    "section": "Abstract",
+    "page": null,
+    "quote": "achieves comparable or better performance than iterative retrieval like IRCoT while being 10-30 times cheaper and 6-13 times faster",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8023",
+    "paper_id": "P8022",
+    "claim_id": "C8022",
+    "section": "Abstract",
+    "page": null,
+    "quote": "achieving a 7% improvement in associative memory tasks over the state-of-the-art embedding model",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8024",
+    "paper_id": "P8023",
+    "claim_id": "C8023",
+    "section": "Abstract",
+    "page": null,
+    "quote": "improve the best performance on the QuALITY benchmark by 20% in absolute accuracy",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8025",
+    "paper_id": "P8024",
+    "claim_id": "C8024",
+    "section": "Abstract",
+    "page": null,
+    "quote": "On long-text question answering tasks our method outperforms baseline approaches that use long context windows, recurrence, and retrieval.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8026",
+    "paper_id": "P8025",
+    "claim_id": "C8025",
+    "section": "Abstract",
+    "page": null,
+    "quote": "popular LLMs effectively utilize only 10-20% of the context",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8027",
+    "paper_id": "P8026",
+    "claim_id": "C8026",
+    "section": "Abstract",
+    "page": null,
+    "quote": "multi-hop reasoning collapses under multi-party attribution even with oracle evidence (26% accuracy)",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8028",
+    "paper_id": "P8027",
+    "claim_id": "C8027",
+    "section": "Abstract",
+    "page": null,
+    "quote": "SeCom exhibits a significant performance advantage over baselines on long-term conversation benchmarks LOCOMO and Long-MT-Bench+.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8029",
+    "paper_id": "P8028",
+    "claim_id": "C8028",
+    "section": "第 4.3 节表 1，MSC、Zero-shot、Session 5 的 BL-2 列。",
+    "page": 7,
+    "quote": "ChatGPT · 5.38; ChatGPTLDA · 7.37",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8030",
+    "paper_id": "P8029",
+    "claim_id": "C8029",
+    "section": "第 4.3 节引用的表 4，Participation-Accuracy 的 100k 列。检索行标签按原表拼写。",
+    "page": null,
+    "quote": "FullMemory · 0.533; RetrievalMemmory · 0.833",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8031",
+    "paper_id": "P8030",
+    "claim_id": "C8030",
+    "section": "第 3 节表 1，Conversation Chronicles 分组的 Mauve 列。",
+    "page": null,
+    "quote": "Memory Retrieval · 33.06; Theanine (Ours) · 64.41",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8032",
+    "paper_id": "P8031",
+    "claim_id": "C8031",
+    "section": "第 7.4 节表 3，Overall 行。",
+    "page": null,
+    "quote": "Full-context (OSS-20B) · 39.0; Hindsight (OSS-20B) · 83.6",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8033",
+    "paper_id": "P8032",
+    "claim_id": "C8032",
+    "section": "Abstract",
+    "page": null,
+    "quote": "ACON reduces peak token usage by 26-54% while improving task success over existing compression baselines.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8034",
+    "paper_id": "P8033",
+    "claim_id": "C8033",
+    "section": "Abstract",
+    "page": null,
+    "quote": "Experiments on LoCoMo, LongMemEval, and PersonaMem-v2 show that EverMemOS significantly outperforms state-of-the-art methods on memory-augmented reasoning tasks.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8035",
+    "paper_id": "P8034",
+    "claim_id": "C8034",
+    "section": "Abstract",
+    "page": null,
+    "quote": "Experiments on LoCoMo and LongMemEval demonstrate that MAGMA consistently outperforms state-of-the-art agentic memory systems in long-horizon reasoning tasks.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8036",
+    "paper_id": "P8035",
+    "claim_id": "C8035",
+    "section": "Abstract",
+    "page": null,
+    "quote": "With only 152 training QA pairs, Memory-R1 outperforms strong baselines and generalizes across diverse question types",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8037",
+    "paper_id": "P8036",
+    "claim_id": "C8036",
+    "section": "Abstract",
+    "page": null,
+    "quote": "GPT-4o's success rate on Game of 24 increased from 10% to 99%",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8038",
+    "paper_id": "P8037",
+    "claim_id": "C8037",
+    "section": "Abstract",
+    "page": null,
+    "quote": "achieves 90.2% accuracy on LoCoMo and 85.5% on LongMemEval-S.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8039",
+    "paper_id": "P8038",
+    "claim_id": "C8038",
+    "section": "Abstract",
+    "page": null,
+    "quote": "CoM outperforms strong baselines with accuracy gains of 7.5%–10.4%",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8040",
+    "paper_id": "P8039",
+    "claim_id": "C8039",
+    "section": "Abstract",
+    "page": null,
+    "quote": "GRACE-Mem achieves 85.3% on LoCoMo and 73.2% on LongMemEval, surpassing the previously reported state of the art, AMA, by 7.9 and 3.4 percentage points, respectively.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8041",
+    "paper_id": "P8040",
+    "claim_id": "C8040",
+    "section": "Abstract",
+    "page": null,
+    "quote": "MRPrompt allows small models (e.g., Qwen3-8B) to match the performance of much larger closed-source LLMs",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8042",
+    "paper_id": "P8041",
+    "claim_id": "C8041",
+    "section": "Abstract",
+    "page": null,
+    "quote": "achieving only around 50% overall accuracy",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8043",
+    "paper_id": "P8042",
+    "claim_id": "C8042",
+    "section": "Abstract",
+    "page": null,
+    "quote": "achieving 6.7%, 7.7%, and 5.3% higher accuracy on M3-Bench-robot, M3-Bench-web and VideoMME-long, respectively.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8044",
+    "paper_id": "P8043",
+    "claim_id": "C8043",
+    "section": "Abstract",
+    "page": null,
+    "quote": "improves success rates in embodied action and accuracy in knowledge QA by up to 20.89% and 10.12%",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8045",
+    "paper_id": "P8044",
+    "claim_id": "C8044",
+    "section": "Abstract",
+    "page": null,
+    "quote": "AgentOCR preserves over 95% of text-based agent performance while substantially reducing token consumption (>50%)",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8046",
+    "paper_id": "P8045",
+    "claim_id": "C8045",
+    "section": "Abstract",
+    "page": null,
+    "quote": "we can decrease the average cost per query by 2.5x.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8047",
+    "paper_id": "P8046",
+    "claim_id": "C8046",
+    "section": "Abstract",
+    "page": null,
+    "quote": "methods with an ability to summarize and recall previous conversations outperform the standard encoder-decoder architectures",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8048",
+    "paper_id": "P8047",
+    "claim_id": "C8047",
+    "section": "Abstract",
+    "page": null,
+    "quote": "outperforms strong history-concatenation (ReAct-style) baselines […] while maintaining nearly constant token counts across multi-turn interactions.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8049",
+    "paper_id": "P8048",
+    "claim_id": "C8048",
+    "section": "Abstract",
+    "page": null,
+    "quote": "simple full-context approaches achieve 70-82% accuracy […] Mem0 achieve only 30-45% when operating on conversation histories under 150 interactions.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8050",
+    "paper_id": "P8049",
+    "claim_id": "C8049",
+    "section": "Abstract",
+    "page": null,
+    "quote": "migrating the procedural memory to a weaker model yields substantial performance gains.",
+    "stance": "Support"
+  },
+  {
+    "evidence_id": "E8051",
+    "paper_id": "P8050",
+    "claim_id": "C8050",
+    "section": "Abstract",
+    "page": null,
+    "quote": "Experimental results on 13 datasets demonstrate that our framework effectively improves the performance of LLMs.",
+    "stance": "Support"
+  }
+]

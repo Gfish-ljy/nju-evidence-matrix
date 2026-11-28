@@ -1,0 +1,402 @@
+[
+  {
+    "paper_id": "P8001",
+    "title": "Personalizing Chatbot Communication with Associative Memory",
+    "year": 2025,
+    "venue": "RANLP Student Research Workshop",
+    "url": "https://aclanthology.org/2025.ranlp-stud.8.pdf#page=1",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8002",
+    "title": "MemoryBank: Enhancing Large Language Models with Long-Term Memory",
+    "year": 2024,
+    "venue": "AAAI",
+    "url": "https://arxiv.org/html/2305.10250#S4",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8003",
+    "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+    "year": 2024,
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2024.acl-long.747.pdf#page=7",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8004",
+    "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+    "year": 2025,
+    "venue": "ICLR",
+    "url": "https://arxiv.org/html/2410.10813v2#S5.SS3",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8005",
+    "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+    "year": 2025,
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.413.pdf#page=7",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8006",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2304.03442",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8007",
+    "title": "MemGPT: Towards LLMs as Operating Systems",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/html/2310.08560v2#S3.SS2",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8008",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2303.11366",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8009",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2305.16291",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8010",
+    "title": "ExpeL: LLM Agents Are Experiential Learners",
+    "year": 2024,
+    "venue": "AAAI",
+    "url": "https://arxiv.org/html/2308.10144#S5.SS4",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8011",
+    "title": "Agent Workflow Memory",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2409.07429",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8012",
+    "title": "A-MEM: Agentic Memory for LLM Agents",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/html/2502.12110#S4.SS3",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8013",
+    "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.19413",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8014",
+    "title": "Memory OS of AI Agent",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2506.06326",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8015",
+    "title": "Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2507.05257",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8016",
+    "title": "MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2602.16313",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8017",
+    "title": "Mem-α: Learning Memory Construction via Reinforcement Learning",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2509.25911",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8018",
+    "title": "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2509.24704",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8019",
+    "title": "SimpleMem: Efficient Lifelong Memory for LLM Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2601.02553",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8020",
+    "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2501.13956",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8021",
+    "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2405.14831",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8022",
+    "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2502.14802",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8023",
+    "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2401.18059",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8024",
+    "title": "Walking Down the Memory Maze: Beyond Context Limit through Interactive Reading",
+    "year": 2023,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2310.05029",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8025",
+    "title": "BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack",
+    "year": 2024,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2406.10149",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8026",
+    "title": "Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2602.01313",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8027",
+    "title": "On Memory Construction and Retrieval for Personalized Conversational Agents",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2502.05589",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8028",
+    "title": "Hello Again! LLM-powered Personalized Agent for Long-term Dialogue",
+    "year": 2025,
+    "venue": "NAACL",
+    "url": "https://aclanthology.org/2025.naacl-long.272.pdf#page=7",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8029",
+    "title": "MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents",
+    "year": 2025,
+    "venue": "Findings of ACL",
+    "url": "https://arxiv.org/html/2506.21605#S4.SS3",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8030",
+    "title": "Towards Lifelong Dialogue Agents via Timeline-based Memory Management",
+    "year": 2025,
+    "venue": "NAACL",
+    "url": "https://arxiv.org/html/2406.10996v3#S3",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8031",
+    "title": "Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/html/2512.12818",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8032",
+    "title": "ACON: Optimizing Context Compression for Long-horizon LLM Agents",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2510.00615",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8033",
+    "title": "EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning",
+    "year": 2026,
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2125/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8034",
+    "title": "MAGMA: A Multi-Graph based Agentic Memory Architecture for AI Agents",
+    "year": 2026,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2601.03236",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8035",
+    "title": "Memory-R1: Enhancing Large Language Model Agents to Manage and Utilize Memories via Reinforcement Learning",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2508.19828",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8036",
+    "title": "Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.07952",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8037",
+    "title": "Long-Term Agent Memory through Complementary Curation and Consolidation",
+    "year": 2026,
+    "venue": "Findings of IJCNLP-AACL",
+    "url": "https://aclanthology.org/2026.findings-aacl.218/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8038",
+    "title": "Chain-of-Memory: Lightweight Memory Construction with Dynamic Evolution for LLM Agents",
+    "year": 2026,
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.534/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8039",
+    "title": "GRACE-Mem: Graph Retrieval with Agentic Curation of Evidence for Long-Term Conversational Memory",
+    "year": 2026,
+    "venue": "AKBC",
+    "url": "https://aclanthology.org/2026.akbc-1.21/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8040",
+    "title": "Memory-Driven Role-Playing: Evaluation and Enhancement of Persona Knowledge Utilization in LLMs",
+    "year": 2026,
+    "venue": "Findings of ACL",
+    "url": "https://aclanthology.org/2026.findings-acl.1175/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8041",
+    "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.14225",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8042",
+    "title": "Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2508.09736",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8043",
+    "title": "G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2506.07398",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8044",
+    "title": "AgentOCR: Reimagining Agent History via Optical Self-Compression",
+    "year": 2026,
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.230/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8045",
+    "title": "Sleep-time Compute: Beyond Inference Scaling at Test-time",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2504.13171",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8046",
+    "title": "Beyond Goldfish Memory: Long-Term Open-Domain Conversation",
+    "year": 2022,
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2022.acl-long.356/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8047",
+    "title": "MemSearcher: Iterative Memory Integration for Search Agent via End-to-End Reinforcement Learning",
+    "year": 2026,
+    "venue": "Findings of ACL",
+    "url": "https://aclanthology.org/2026.findings-acl.736/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8048",
+    "title": "Convomem Benchmark: Why Your First 150 Conversations Don't Need RAG",
+    "year": 2025,
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2511.10523",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8049",
+    "title": "Memp: Exploring Agent Procedural Memory",
+    "year": 2026,
+    "venue": "Findings of ACL",
+    "url": "https://aclanthology.org/2026.findings-acl.866/",
+    "is_selected": true
+  },
+  {
+    "paper_id": "P8050",
+    "title": "ExpeTrans: LLMs Are Experiential Transfer Learners",
+    "year": 2025,
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.520/",
+    "is_selected": true
+  }
+]

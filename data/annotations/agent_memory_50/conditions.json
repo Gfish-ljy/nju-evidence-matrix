@@ -1,0 +1,546 @@
+[
+  {
+    "condition_id": "CD8001",
+    "claim_id": "C8001",
+    "dataset": "基于 MultiSessionChat 的 100 组英文对话",
+    "model": "Gemma 3 1B Instruct",
+    "task": "用户事实问答",
+    "metrics": [
+      "Accuracy"
+    ],
+    "notes": "人工对照参考答案评分。按是否提供原始对话历史分组。"
+  },
+  {
+    "condition_id": "CD8002",
+    "claim_id": "C8002",
+    "dataset": "作者构建的英文记忆问答测试集，97 题",
+    "model": "SiliconFriend-BELLE、SiliconFriend-ChatGPT",
+    "task": "记忆检索和回答",
+    "metrics": [
+      "Retrieval Acc.",
+      "Correctness"
+    ],
+    "notes": "合成多日对话。人工评分，回答正确性允许部分正确。"
+  },
+  {
+    "condition_id": "CD8003",
+    "claim_id": "C8003",
+    "dataset": "LoCoMo",
+    "model": "gpt-3.5-turbo",
+    "task": "长期对话问答",
+    "metrics": [
+      "Overall F1"
+    ],
+    "notes": "两组 top-k 都为 5，取最终答案的总体 F1。"
+  },
+  {
+    "condition_id": "CD8004",
+    "claim_id": "C8004",
+    "dataset": "LongMemEval-M",
+    "model": "Stella V5 1.5B 检索器",
+    "task": "长期对话证据检索",
+    "metrics": [
+      "Recall@5"
+    ],
+    "notes": "固定 Value = Round。检索器见第 5.1 节。"
+  },
+  {
+    "condition_id": "CD8005",
+    "claim_id": "C8005",
+    "dataset": "LongMemEval",
+    "model": "Contriever、Gemini 1.5 Flash",
+    "task": "对话记忆检索",
+    "metrics": [
+      "Recall@5"
+    ],
+    "notes": "采用表 2 的 PR 单模块条件，同列比较。"
+  },
+  {
+    "condition_id": "CD8006",
+    "claim_id": "C8006",
+    "dataset": "受 The Sims 启发的 25 智能体小镇",
+    "model": null,
+    "task": "社会行为模拟",
+    "metrics": [
+      "行为可信度"
+    ],
+    "notes": "结论来自模拟环境和系统组件消融。"
+  },
+  {
+    "condition_id": "CD8007",
+    "claim_id": "C8007",
+    "dataset": "合成嵌套键值检索，140 个 UUID 键值对",
+    "model": "GPT-4、GPT-4 Turbo、MemGPT + GPT-4",
+    "task": "多步键值检索",
+    "metrics": [
+      "Accuracy"
+    ],
+    "notes": "论文测试 0–4 层嵌套，抽样 30 种键位置排序。"
+  },
+  {
+    "condition_id": "CD8008",
+    "claim_id": "C8008",
+    "dataset": "HumanEval",
+    "model": "Reflexion、文中 GPT-4 对照",
+    "task": "代码生成",
+    "metrics": [
+      "pass@1"
+    ],
+    "notes": "保留原文比较口径，两项数值均来自论文摘要。"
+  },
+  {
+    "condition_id": "CD8009",
+    "claim_id": "C8009",
+    "dataset": "Minecraft",
+    "model": "GPT-4 驱动的 Voyager",
+    "task": "开放式探索",
+    "metrics": [
+      "发现的不同物品数量"
+    ],
+    "notes": "完整系统比较，同时包含自动课程和迭代提示。"
+  },
+  {
+    "condition_id": "CD8010",
+    "claim_id": "C8010",
+    "dataset": "HotpotQA → FEVER",
+    "model": "ExpeL Transfer、ReAct",
+    "task": "跨任务事实核验",
+    "metrics": [
+      "Success rate"
+    ],
+    "notes": "论文用 gpt-4-0613 改写迁移洞见，完整迁移组使用少量任务示例。"
+  },
+  {
+    "condition_id": "CD8011",
+    "claim_id": "C8011",
+    "dataset": "Mind2Web、WebArena",
+    "model": "AWM",
+    "task": "网页导航",
+    "metrics": [
+      "相对成功率改善"
+    ],
+    "notes": "论文测试离线和在线归纳。两个百分数是相对改善。"
+  },
+  {
+    "condition_id": "CD8012",
+    "claim_id": "C8012",
+    "dataset": "DialSim",
+    "model": "A-Mem、LoCoMo 基线、MemGPT",
+    "task": "多人长对话问答",
+    "metrics": [
+      "F1"
+    ],
+    "notes": "数字按表 2 原有刻度记录。LoCoMo 在这张表里指方法基线。"
+  },
+  {
+    "condition_id": "CD8013",
+    "claim_id": "C8013",
+    "dataset": "LoCoMo",
+    "model": "Mem0",
+    "task": "长程对话问答",
+    "metrics": [
+      "p95 latency",
+      "token cost"
+    ],
+    "notes": "这些效率指标的基线是全上下文方法。"
+  },
+  {
+    "condition_id": "CD8014",
+    "claim_id": "C8014",
+    "dataset": "LoCoMo",
+    "model": "GPT-4o-mini",
+    "task": "长程对话问答",
+    "metrics": [
+      "F1"
+    ],
+    "notes": "保留论文报告的平均改善口径。"
+  },
+  {
+    "condition_id": "CD8015",
+    "claim_id": "C8015",
+    "dataset": "MemoryAgentBench",
+    "model": "上下文基线、RAG 和外部记忆智能体",
+    "task": "增量多轮记忆评测",
+    "metrics": [
+      "四种能力表现"
+    ],
+    "notes": "四项为准确检索、测试时学习、长距离理解和选择性遗忘。"
+  },
+  {
+    "condition_id": "CD8016",
+    "claim_id": "C8016",
+    "dataset": "MemoryArena、LoCoMo",
+    "model": "论文比较的智能体",
+    "task": "跨会话决策和行动",
+    "metrics": [],
+    "notes": "涵盖网页导航、偏好约束规划、渐进检索和顺序推理。"
+  },
+  {
+    "condition_id": "CD8017",
+    "claim_id": "C8017",
+    "dataset": null,
+    "model": "Mem-α",
+    "task": "长序列记忆管理与问答",
+    "metrics": [
+      "token 序列长度"
+    ],
+    "notes": "长度对比为训练样例上限和论文报告的泛化序列长度。"
+  },
+  {
+    "condition_id": "CD8018",
+    "claim_id": "C8018",
+    "dataset": "论文报告的八个基准",
+    "model": "MemGen、ExpeL、AWM",
+    "task": "智能体推理和任务执行",
+    "metrics": [
+      "任务表现改善"
+    ],
+    "notes": "38.22% 为论文报告的最高收益。"
+  },
+  {
+    "condition_id": "CD8019",
+    "claim_id": "C8019",
+    "dataset": "LoCoMo",
+    "model": "SimpleMem",
+    "task": "长期对话问答",
+    "metrics": [
+      "F1",
+      "推理 token 用量"
+    ],
+    "notes": "F1 使用论文所述平均改善，token 用量为报告的最大节省。"
+  },
+  {
+    "condition_id": "CD8020",
+    "claim_id": "C8020",
+    "dataset": "Deep Memory Retrieval（DMR）",
+    "model": "Zep、MemGPT",
+    "task": "长期对话记忆问答",
+    "metrics": [
+      "DMR 得分"
+    ],
+    "notes": "采用 Zep 论文给出的同项基准比较。"
+  },
+  {
+    "condition_id": "CD8021",
+    "claim_id": "C8021",
+    "dataset": "论文的多跳问答基准",
+    "model": "HippoRAG、IRCoT",
+    "task": "多跳问答",
+    "metrics": [
+      "问答表现",
+      "运行速度"
+    ],
+    "notes": "对照是迭代检索，结论限于论文测试。"
+  },
+  {
+    "condition_id": "CD8022",
+    "claim_id": "C8022",
+    "dataset": "论文的联想记忆任务集",
+    "model": "HippoRAG 2、最佳嵌入模型基线",
+    "task": "联想记忆检索",
+    "metrics": [
+      "联想记忆任务表现"
+    ],
+    "notes": "沿用论文的 7% 改善口径。"
+  },
+  {
+    "condition_id": "CD8023",
+    "claim_id": "C8023",
+    "dataset": "QuALITY",
+    "model": "GPT-4、RAPTOR",
+    "task": "长文档多步问答",
+    "metrics": [
+      "Accuracy"
+    ],
+    "notes": "采用论文摘要所述绝对准确率改变量。"
+  },
+  {
+    "condition_id": "CD8024",
+    "claim_id": "C8024",
+    "dataset": "论文的长文本问答任务",
+    "model": "MemWalker",
+    "task": "长文本问答",
+    "metrics": [],
+    "notes": "对照为论文所用的长上下文、循环和普通检索方法。"
+  },
+  {
+    "condition_id": "CD8025",
+    "claim_id": "C8025",
+    "dataset": "BABILong",
+    "model": "论文测试的常用 LLM",
+    "task": "长文档分散证据推理",
+    "metrics": [
+      "有效上下文比例"
+    ],
+    "notes": "比例来自作者对该基准的实验总结。"
+  },
+  {
+    "condition_id": "CD8026",
+    "claim_id": "C8026",
+    "dataset": "EverMemBench",
+    "model": "论文所测系统",
+    "task": "多人协作对话的多跳推理",
+    "metrics": [
+      "Accuracy"
+    ],
+    "notes": "使用 oracle evidence。该基准包括跨群组协作和决策更新。"
+  },
+  {
+    "condition_id": "CD8027",
+    "claim_id": "C8027",
+    "dataset": "LoCoMo、Long-MT-Bench+",
+    "model": "SeCom",
+    "task": "个性化长对话记忆",
+    "metrics": [],
+    "notes": "结论对应片段构建与去噪组合。"
+  },
+  {
+    "condition_id": "CD8028",
+    "claim_id": "C8028",
+    "dataset": "Multi-Session Chat（MSC）",
+    "model": "ChatGPT、ChatGPT + LD-Agent",
+    "task": "多会话回复生成",
+    "metrics": [
+      "BLEU-2"
+    ],
+    "notes": "表 1 的零样本分组。第一个会话用于初始化，取第 5 个会话的 BL-2。"
+  },
+  {
+    "condition_id": "CD8029",
+    "claim_id": "C8029",
+    "dataset": "MemBench 反思记忆子集",
+    "model": "Qwen2.5-7B 系统配置",
+    "task": "参与场景的反思记忆问答",
+    "metrics": [
+      "Participation-Accuracy"
+    ],
+    "notes": "固定 100k 档，只比较参与场景的准确率。"
+  },
+  {
+    "condition_id": "CD8030",
+    "claim_id": "C8030",
+    "dataset": "Conversation Chronicles（CC）",
+    "model": "THEANINE、Memory Retrieval",
+    "task": "英语多会话回复生成",
+    "metrics": [
+      "MAUVE"
+    ],
+    "notes": "使用表 1 的跨会话平均自动评测。"
+  },
+  {
+    "condition_id": "CD8031",
+    "claim_id": "C8031",
+    "dataset": "LongMemEval-S，500 题",
+    "model": "GPT-OSS-20B 回答模型",
+    "task": "长期对话问答",
+    "metrics": [
+      "Overall accuracy"
+    ],
+    "notes": "论文用 GPT-OSS-120B 作为评判模型。"
+  },
+  {
+    "condition_id": "CD8032",
+    "claim_id": "C8032",
+    "dataset": "AppWorld、OfficeBench、Multi-objective QA",
+    "model": "ACON",
+    "task": "长程任务上下文压缩",
+    "metrics": [
+      "峰值 token 用量",
+      "任务成功"
+    ],
+    "notes": "减少幅度是论文报告的区间。"
+  },
+  {
+    "condition_id": "CD8033",
+    "claim_id": "C8033",
+    "dataset": "LoCoMo、LongMemEval、PersonaMem-v2",
+    "model": "EverMemOS",
+    "task": "长程记忆辅助推理",
+    "metrics": [],
+    "notes": "三阶段完整系统与已有方法比较。"
+  },
+  {
+    "condition_id": "CD8034",
+    "claim_id": "C8034",
+    "dataset": "LoCoMo、LongMemEval",
+    "model": "MAGMA",
+    "task": "长程对话记忆推理",
+    "metrics": [],
+    "notes": "结论适用于本文的多图方案和基线。"
+  },
+  {
+    "condition_id": "CD8035",
+    "claim_id": "C8035",
+    "dataset": "LoCoMo、MSC、LongMemEval",
+    "model": "3B–14B 模型",
+    "task": "记忆管理与对话问答",
+    "metrics": [],
+    "notes": "训练 152 对问答。两类智能体使用基于结果的强化学习。"
+  },
+  {
+    "condition_id": "CD8036",
+    "claim_id": "C8036",
+    "dataset": "Game of 24",
+    "model": "GPT-4o",
+    "task": "算术任务的跨题经验复用",
+    "metrics": [
+      "成功率"
+    ],
+    "notes": "采用作者在推理时缓存策略的配置。"
+  },
+  {
+    "condition_id": "CD8037",
+    "claim_id": "C8037",
+    "dataset": "LoCoMo、LongMemEval-S",
+    "model": "论文的混合记忆系统",
+    "task": "长程对话问答",
+    "metrics": [
+      "Accuracy"
+    ],
+    "notes": "数值为混合配置在两项基准上的绝对成绩。"
+  },
+  {
+    "condition_id": "CD8038",
+    "claim_id": "C8038",
+    "dataset": "LongMemEval、LoCoMo",
+    "model": "CoM",
+    "task": "记忆增强问答",
+    "metrics": [
+      "Accuracy"
+    ],
+    "notes": "沿用原文摘要的提升口径。"
+  },
+  {
+    "condition_id": "CD8039",
+    "claim_id": "C8039",
+    "dataset": "LoCoMo、LongMemEval",
+    "model": "GRACE-Mem、AMA",
+    "task": "长程对话记忆问答",
+    "metrics": [
+      "论文报告的基准分数"
+    ],
+    "notes": "在论文的报告口径下与 AMA 比较。"
+  },
+  {
+    "condition_id": "CD8040",
+    "claim_id": "C8040",
+    "dataset": "MRBench，中英文",
+    "model": "Qwen3-8B、Qwen3-Max、GLM-4.7",
+    "task": "基于角色知识的对话生成",
+    "metrics": [
+      "角色扮演能力"
+    ],
+    "notes": "这是论文报告的提示配置及角色扮演任务成绩。"
+  },
+  {
+    "condition_id": "CD8041",
+    "claim_id": "C8041",
+    "dataset": "PersonaMem",
+    "model": "GPT-4.1、o4-mini、GPT-4.5、o1、Gemini 2.0 等",
+    "task": "根据变化中的用户档案选择回复",
+    "metrics": [
+      "Overall accuracy"
+    ],
+    "notes": "模拟互动历史横跨 15 类个性化任务。引文指论文直接提示的部分模型结果。"
+  },
+  {
+    "condition_id": "CD8042",
+    "claim_id": "C8042",
+    "dataset": "M3-Bench-robot、M3-Bench-web、VideoMME-long",
+    "model": "M3-Agent、Gemini-1.5-Pro 与 GPT-4o 提示基线",
+    "task": "长视频问答",
+    "metrics": [
+      "Accuracy"
+    ],
+    "notes": "保留原文 higher accuracy 的百分数口径。"
+  },
+  {
+    "condition_id": "CD8043",
+    "claim_id": "C8043",
+    "dataset": "论文报告的五项基准",
+    "model": "三种 LLM 基座与三种多智能体框架",
+    "task": "具身行动与知识问答",
+    "metrics": [
+      "成功率",
+      "Accuracy"
+    ],
+    "notes": "报告最大值，原框架不变。"
+  },
+  {
+    "condition_id": "CD8044",
+    "claim_id": "C8044",
+    "dataset": "ALFWorld、检索式问答任务",
+    "model": "AgentOCR、文本历史智能体",
+    "task": "多轮智能体行动与检索问答",
+    "metrics": [
+      "性能保留比例",
+      "token 用量"
+    ],
+    "notes": "与论文的文本历史版本比较。"
+  },
+  {
+    "condition_id": "CD8045",
+    "claim_id": "C8045",
+    "dataset": "Multi-Query GSM-Symbolic",
+    "model": "Sleep-time Compute",
+    "task": "同上下文多问题推理",
+    "metrics": [
+      "平均每题计算开销"
+    ],
+    "notes": "多个相关问题共享同一上下文及预计算结果。"
+  },
+  {
+    "condition_id": "CD8046",
+    "claim_id": "C8046",
+    "dataset": "Multi-Session Chat（MSC）",
+    "model": "论文比较的检索、摘要回忆与编解码模型",
+    "task": "开放域多会话对话",
+    "metrics": [],
+    "notes": "论文包含自动及人工评估。"
+  },
+  {
+    "condition_id": "CD8047",
+    "claim_id": "C8047",
+    "dataset": "论文采用的公开检索问答数据",
+    "model": "MemSearcher、ReAct 式历史拼接基线",
+    "task": "多轮搜索问答",
+    "metrics": [
+      "任务表现",
+      "token 数"
+    ],
+    "notes": "对照为保留并拼接完整交互历史的方案。"
+  },
+  {
+    "condition_id": "CD8048",
+    "claim_id": "C8048",
+    "dataset": "ConvoMem",
+    "model": "全上下文模型、Mem0 等",
+    "task": "对话记忆问答",
+    "metrics": [
+      "Accuracy"
+    ],
+    "notes": "范围依作者报告的历史规模和方法条件记录。"
+  },
+  {
+    "condition_id": "CD8049",
+    "claim_id": "C8049",
+    "dataset": "TravelPlanner、ALFWorld",
+    "model": "论文比较的强弱模型",
+    "task": "程序记忆跨模型迁移",
+    "metrics": [
+      "任务表现"
+    ],
+    "notes": "迁移对象是可复用的程序记忆库。"
+  },
+  {
+    "condition_id": "CD8050",
+    "claim_id": "C8050",
+    "dataset": "论文报告的 13 个数据集",
+    "model": "ExpeTrans",
+    "task": "跨任务经验迁移",
+    "metrics": [
+      "任务表现"
+    ],
+    "notes": "实验范围为论文所用源任务和目标任务。"
+  }
+]

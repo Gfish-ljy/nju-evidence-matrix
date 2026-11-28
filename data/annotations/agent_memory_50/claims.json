@@ -1,0 +1,703 @@
+[
+  {
+    "claim_id": "C8001",
+    "paper_id": "P8001",
+    "problem": "缺少原始对话历史时，用户事实记忆能否改善问答？",
+    "method": "比较基础 Gemma 3 与加入事实抽取、存储和检索的系统。",
+    "condition_id": "CD8001",
+    "finding": "无原始对话历史时，基础模型和记忆系统的准确率分别为 16% 和 57%。有原始对话历史时，两者分别为 66% 和 61%。两组比较均不限回答长度。",
+    "evidence_ids": [
+      "E8001",
+      "E8002"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8002",
+    "paper_id": "P8002",
+    "problem": "同样使用 MemoryBank，基础模型不同会如何影响记忆检索与作答？",
+    "method": "比较 SiliconFriend 的 BELLE 版和 ChatGPT 版。",
+    "condition_id": "CD8002",
+    "finding": "在英文测试中，BELLE 版的检索准确率较高，0.814 对 0.763。ChatGPT 版的回答正确性评分较高，0.716 对 0.479。",
+    "evidence_ids": [
+      "E8003"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8003",
+    "paper_id": "P8003",
+    "problem": "检索结构化事实与检索原始对话，哪一种有利于长期对话问答？",
+    "method": "固定召回 5 条，比较 Dialog 和 Observation 两种检索单位。",
+    "condition_id": "CD8003",
+    "finding": "结构化事实的整体问答 F1 为 43.3，原始对话为 38.8，前者高 4.5 分。",
+    "evidence_ids": [
+      "E8004"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8004",
+    "paper_id": "P8004",
+    "problem": "给单轮对话的检索索引补充用户事实，能否找回更多证据？",
+    "method": "比较单轮原文索引和原文附加抽取事实的索引。",
+    "condition_id": "CD8004",
+    "finding": "在单轮设置下，Recall@5 从 0.582 升至 0.644，提高 6.2 个百分点。",
+    "evidence_ids": [
+      "E8005"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8005",
+    "paper_id": "P8005",
+    "problem": "按不同粒度整理对话记忆，能否改善后续召回？",
+    "method": "消融比较基础 RAG 与只加入事前反思模块（PR）的 RAG。",
+    "condition_id": "CD8005",
+    "finding": "加入 PR 后，LongMemEval 的 Recall@5 从 54.3% 升至 57.4%，提高 3.1 个百分点。",
+    "evidence_ids": [
+      "E8006"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8006",
+    "paper_id": "P8006",
+    "problem": "记忆流、反思和规划有助于形成可信的模拟行为吗？",
+    "method": "将经历写成自然语言记忆，生成高层反思后按需检索。通过消融检查观察、规划和反思。",
+    "condition_id": "CD8006",
+    "finding": "在作者的沙盒评估中，观察、规划和反思均对行为可信度有贡献。",
+    "evidence_ids": [
+      "E8007"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8007",
+    "paper_id": "P8007",
+    "problem": "借助分层记忆与重复查找，模型能否完成多步键值检索？",
+    "method": "在合成键值任务中改变嵌套深度，对照直接给固定上下文的模型与使用函数逐步查询的 MemGPT。",
+    "condition_id": "CD8007",
+    "finding": "直接提示的 GPT-4 和 GPT-4 Turbo 在 3 层嵌套时准确率降至 0%。以 GPT-4 为基座的 MemGPT 能逐步完成更深的查找，在作者测试的深度变化下保持表现。",
+    "evidence_ids": [
+      "E8008"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8008",
+    "paper_id": "P8008",
+    "problem": "把失败后的反思留给后续尝试，是否有助于代码任务？",
+    "method": "将任务反馈转为自然语言反思并写入情景记忆，供下轮决策使用。",
+    "condition_id": "CD8008",
+    "finding": "论文报告 Reflexion 在 HumanEval 上达到 91% pass@1，文中引用的 GPT-4 对照成绩为 80%。",
+    "evidence_ids": [
+      "E8009"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8009",
+    "paper_id": "P8009",
+    "problem": "可复用的代码技能库能否帮助智能体持续探索？",
+    "method": "将已验证的动作程序存为可执行技能，配合自动课程和迭代反馈探索。",
+    "condition_id": "CD8009",
+    "finding": "在 Minecraft 实验中，Voyager 找到的不同物品数量为此前最佳方法的 3.3 倍。",
+    "evidence_ids": [
+      "E8010"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8010",
+    "paper_id": "P8010",
+    "problem": "在源任务提炼的经验能否用于新的事实核验任务？",
+    "method": "把 HotpotQA 的洞见迁移到 FEVER，对照 ExpeL Transfer 与 ReAct。",
+    "condition_id": "CD8010",
+    "finding": "在 FEVER 上，ExpeL Transfer 的成功率为 70%，ReAct 为 63%，相差 7 个百分点。",
+    "evidence_ids": [
+      "E8011"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8011",
+    "paper_id": "P8011",
+    "problem": "能否从以往网页操作中归纳可复用流程，提高后续成功率？",
+    "method": "从轨迹归纳工作流程，并选择与当前网页任务相关的流程供智能体使用。",
+    "condition_id": "CD8011",
+    "finding": "作者报告，相比各自基线，Mind2Web 与 WebArena 的成功率指标相对提高 24.6% 和 51.1%。",
+    "evidence_ids": [
+      "E8012"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8012",
+    "paper_id": "P8012",
+    "problem": "动态链接和更新记忆，能否改善多人对话问答？",
+    "method": "把记忆写成结构化笔记并动态链接，在相同的 DialSim 任务上比较 A-Mem、LoCoMo 基线及 MemGPT。",
+    "condition_id": "CD8012",
+    "finding": "在 DialSim 上，A-Mem 的 F1 为 3.45，LoCoMo 基线为 2.55，MemGPT 为 1.18。",
+    "evidence_ids": [
+      "E8013"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8013",
+    "paper_id": "P8013",
+    "problem": "持续提取和更新会话记忆能否减少整段历史的处理开销？",
+    "method": "比较 Mem0 的事实抽取与检索方案和每次读取完整会话历史的方案。",
+    "condition_id": "CD8013",
+    "finding": "在论文的 LoCoMo 设置下，相比全上下文方案，Mem0 的 p95 延迟低 91%，token 开销减少超过 90%。",
+    "evidence_ids": [
+      "E8014"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8014",
+    "paper_id": "P8014",
+    "problem": "短、中、长期分层记忆能否改善多会话回答？",
+    "method": "使用 MemoryOS 的三层存储及分层更新，与论文所列基线比较。",
+    "condition_id": "CD8014",
+    "finding": "在 LoCoMo 上使用 GPT-4o-mini 时，作者报告 F1 相比基线平均改善 49.11%。",
+    "evidence_ids": [
+      "E8015"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8015",
+    "paper_id": "P8015",
+    "problem": "现有智能体能否同时处理检索、学习、理解和遗忘？",
+    "method": "把不同来源的数据转换为增量多轮任务，考察上下文、RAG 和外部记忆系统。",
+    "condition_id": "CD8015",
+    "finding": "在 MemoryAgentBench 的测试中，作者发现被测方法未能同时掌握四种记忆能力。",
+    "evidence_ids": [
+      "E8016"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8016",
+    "paper_id": "P8016",
+    "problem": "已有对话记忆高分能否反映智能体用记忆继续做事的能力？",
+    "method": "在 MemoryArena 中安排相互依赖的多会话子任务，让早期行动和反馈影响后续决策。",
+    "condition_id": "CD8016",
+    "finding": "作者观察到，一些在 LoCoMo 表现接近饱和的智能体在 MemoryArena 行动任务上仍表现不佳。",
+    "evidence_ids": [
+      "E8017"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8017",
+    "paper_id": "P8017",
+    "problem": "用答题奖励学出的记忆管理策略能否泛化到更长的历史？",
+    "method": "以历史问答准确率为奖励，训练智能体从顺序输入中管理核心、情景和语义记忆。",
+    "condition_id": "CD8017",
+    "finding": "训练样例最长 3 万 token，论文报告所得策略可以泛化到超过 40 万 token 的序列。",
+    "evidence_ids": [
+      "E8018"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8018",
+    "paper_id": "P8018",
+    "problem": "在推理过程中生成潜在记忆能否改善任务表现？",
+    "method": "用记忆触发模块决定何时调用，以当前推理状态生成潜在记忆，与外部记忆方法比较。",
+    "condition_id": "CD8018",
+    "finding": "在论文覆盖的八个基准中，相对 ExpeL、AWM 等方法的最大报告提升为 38.22%。",
+    "evidence_ids": [
+      "E8019"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8019",
+    "paper_id": "P8019",
+    "problem": "压缩并按意图检索旧会话能否改善准确率和 token 效率？",
+    "method": "将对话压缩为可索引记忆单元，在会话内合并相关信息，并按当前意图确定检索范围。",
+    "condition_id": "CD8019",
+    "finding": "作者报告，在 LoCoMo 上平均 F1 改善 26.4%，推理 token 用量最多减少到约三十分之一。",
+    "evidence_ids": [
+      "E8020"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8020",
+    "paper_id": "P8020",
+    "problem": "时序知识图能否改善深层会话记忆问答？",
+    "method": "用 Graphiti 把会话与结构化资料纳入带历史关系的知识图，与 MemGPT 比较。",
+    "condition_id": "CD8020",
+    "finding": "在 DMR 上，作者报告 Zep 得分为 94.8%，MemGPT 对照为 93.4%。",
+    "evidence_ids": [
+      "E8021"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8021",
+    "paper_id": "P8021",
+    "problem": "用图上的单步检索能否降低多跳问答的检索开销？",
+    "method": "用知识图及个性化 PageRank 做单步检索，与 IRCoT 式迭代检索比较。",
+    "condition_id": "CD8021",
+    "finding": "在论文的多跳问答比较中，单步 HippoRAG 的表现与 IRCoT 相当或更好，运行速度为其 6–13 倍。",
+    "evidence_ids": [
+      "E8022"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8022",
+    "paper_id": "P8022",
+    "problem": "怎样让图检索既关联线索又保留基本事实检索能力？",
+    "method": "HippoRAG 2 在个性化 PageRank 基础上加深段落整合并改进在线模型使用。",
+    "condition_id": "CD8022",
+    "finding": "作者报告，在联想记忆任务上 HippoRAG 2 比所比较的最佳嵌入模型提高 7%。",
+    "evidence_ids": [
+      "E8023"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8023",
+    "paper_id": "P8023",
+    "problem": "按层次检索长文档摘要能否改善复杂问答？",
+    "method": "递归聚类并概括文本块，以树形结构同时检索细节与高层摘要，配合 GPT-4 作答。",
+    "condition_id": "CD8023",
+    "finding": "论文报告，RAPTOR 配合 GPT-4 在 QuALITY 上使当时最佳准确率提高 20 个百分点。",
+    "evidence_ids": [
+      "E8024"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8024",
+    "paper_id": "P8024",
+    "problem": "模型能否主动浏览长文本来定位回答所需信息？",
+    "method": "先把长文本整理为摘要树，让 MemWalker 在回答时沿树交互式定位线索，与长上下文、循环及检索基线比较。",
+    "condition_id": "CD8024",
+    "finding": "作者报告，MemWalker 在论文的长文本问答任务上优于所比较的三类基线。",
+    "evidence_ids": [
+      "E8025"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8025",
+    "paper_id": "P8025",
+    "problem": "把推理证据散布在长文档中时，常用模型能有效利用多长的上下文？",
+    "method": "将 20 类 bAbI 推理任务的证据插入长文本，用不同上下文长度评估模型。",
+    "condition_id": "CD8025",
+    "finding": "作者报告，所测常用模型有效利用的上下文约为 10%–20%，推理复杂度增加时表现进一步下降。",
+    "evidence_ids": [
+      "E8026"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8026",
+    "paper_id": "P8026",
+    "problem": "多人协作对话的证据已经给定时，模型还能正确归属并串联信息吗？",
+    "method": "用 EverMemBench 的多人对话评测多跳问答，考察直接提供参考证据的条件。",
+    "condition_id": "CD8026",
+    "finding": "作者报告，即使提供参考证据，多人归属条件下的多跳推理准确率也只有 26%。",
+    "evidence_ids": [
+      "E8027"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8027",
+    "paper_id": "P8027",
+    "problem": "按话题划分旧对话并压缩噪声，能否改善个性化记忆检索？",
+    "method": "SeCom 先分割形成主题连贯的片段，再用提示压缩去噪，与论文基线比较。",
+    "condition_id": "CD8027",
+    "finding": "作者报告，SeCom 在 LoCoMo 和 Long-MT-Bench+ 两个长对话基准上均优于所比较的基线。",
+    "evidence_ids": [
+      "E8028"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8028",
+    "paper_id": "P8028",
+    "problem": "加入长期事件记忆和角色信息能否改善多会话回复？",
+    "method": "比较零样本 ChatGPT 和接入 LD-Agent 的同一模型。",
+    "condition_id": "CD8028",
+    "finding": "在 MSC 的第 5 个会话中，接入 LD-Agent 后，ChatGPT 的 BLEU-2 从 5.38 升至 7.37。",
+    "evidence_ids": [
+      "E8029"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8029",
+    "paper_id": "P8029",
+    "problem": "历史变长以后，保留完整历史和按需检索哪一种更有利于推断用户特征？",
+    "method": "在反思记忆的参与场景里比较 FullMemory 和 RetrievalMemory。",
+    "condition_id": "CD8029",
+    "finding": "在表中 100k token 档，检索记忆的准确率为 0.833，完整记忆为 0.533。",
+    "evidence_ids": [
+      "E8030"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8030",
+    "paper_id": "P8030",
+    "problem": "加入时间线能否改善长程对话回复？",
+    "method": "THEANINE 将时间及因果相关的旧记忆组织成时间线，与常规记忆检索对照。",
+    "condition_id": "CD8030",
+    "finding": "在 Conversation Chronicles 上，THEANINE 的 MAUVE 为 64.41，常规 Memory Retrieval 为 33.06。",
+    "evidence_ids": [
+      "E8031"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8031",
+    "paper_id": "P8031",
+    "problem": "在回答模型不变时，结构化记忆能否比整段历史更有效？",
+    "method": "比较 Hindsight 和将原始历史直接放入提示词的全上下文方案，两者采用相同的 20B 基座。",
+    "condition_id": "CD8031",
+    "finding": "在 LongMemEval-S 上，Hindsight 的总体准确率为 83.6%，全上下文基线为 39.0%，相差 44.6 个百分点。",
+    "evidence_ids": [
+      "E8032"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8032",
+    "paper_id": "P8032",
+    "problem": "能否减少长程智能体的峰值上下文开销并维持任务表现？",
+    "method": "根据失败案例迭代修改历史及观察压缩规则，并与论文采用的压缩基线比较。",
+    "condition_id": "CD8032",
+    "finding": "在论文的三组任务中，ACON 的峰值 token 用量减少 26%–54%，作者同时报告任务成功表现改善。",
+    "evidence_ids": [
+      "E8033"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8033",
+    "paper_id": "P8033",
+    "problem": "对话先写成情景记录、再整理成主题，能否改善长程问答？",
+    "method": "将对话写入 MemCells，按主题归并为 MemScenes，再按问题重构所需的上下文。",
+    "condition_id": "CD8033",
+    "finding": "论文报告，EverMemOS 在 LoCoMo、LongMemEval 和 PersonaMem-v2 的记忆辅助推理评测中优于所比较的已有方法。",
+    "evidence_ids": [
+      "E8034"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8034",
+    "paper_id": "P8034",
+    "problem": "把时间、实体等关系分开建图能否改善记忆检索和长程推理？",
+    "method": "把每条记忆分别表示在语义、时间、因果和实体图中，依据查询策略遍历相关关系。",
+    "condition_id": "CD8034",
+    "finding": "论文报告，MAGMA 在 LoCoMo 与 LongMemEval 的长程推理测试中持续优于所比较的记忆系统。",
+    "evidence_ids": [
+      "E8035"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8035",
+    "paper_id": "P8035",
+    "problem": "用较少问答样本训练记忆写入与使用策略，能否适配不同任务和模型？",
+    "method": "分别用强化学习训练记忆管理者和回答者。管理者学习新增、更新、删除及不操作。",
+    "condition_id": "CD8035",
+    "finding": "论文报告，使用 152 对训练问答时，Memory-R1 优于文中基线，并在 LoCoMo、MSC、LongMemEval 和 3B–14B 模型上验证其泛化表现。",
+    "evidence_ids": [
+      "E8036"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8036",
+    "paper_id": "P8036",
+    "problem": "推理时保留已验证策略能否帮助同类题的后续作答？",
+    "method": "跨题保留精简策略和代码，遇到后续问题时复用。",
+    "condition_id": "CD8036",
+    "finding": "在 Game of 24 上，GPT-4o 复用自行发现的 Python 解法后，论文报告成功率从 10% 提升到 99%。",
+    "evidence_ids": [
+      "E8037"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8037",
+    "paper_id": "P8037",
+    "problem": "情景记忆和结构化关系记忆能否在长期对话中互补？",
+    "method": "用混合记忆同时保留事件经历与结构化关系，并通过归并控制存储开销。",
+    "condition_id": "CD8037",
+    "finding": "作者报告，合并两类记忆后，LoCoMo 准确率为 90.2%，LongMemEval-S 为 85.5%。",
+    "evidence_ids": [
+      "E8038"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8038",
+    "paper_id": "P8038",
+    "problem": "将记忆片段串成推理路径，能否兼顾记忆准确率和开销？",
+    "method": "把检索到的片段动态整理成推理链，并自适应裁剪无关片段，与论文基线比较。",
+    "condition_id": "CD8038",
+    "finding": "作者在 LongMemEval 和 LoCoMo 上报告了 7.5%–10.4% 的准确率提升。",
+    "evidence_ids": [
+      "E8039"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8039",
+    "paper_id": "P8039",
+    "problem": "以原始对话重建证据上下文能否改善长程记忆问答？",
+    "method": "先用图找候选，再以压缩记录重排，最后用证据筛选智能体回到原始对话补齐并核实证据。",
+    "condition_id": "CD8039",
+    "finding": "作者报告，GRACE-Mem 在 LoCoMo 和 LongMemEval 分别取得 85.3% 和 73.2%，比 AMA 高 7.9 和 3.4 个百分点。",
+    "evidence_ids": [
+      "E8040"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8040",
+    "paper_id": "P8040",
+    "problem": "结构化检索角色记忆能否改善小模型的角色扮演？",
+    "method": "在 MRBench 测试分阶段记忆能力，借助 MRPrompt 引导检索和回复生成。",
+    "condition_id": "CD8040",
+    "finding": "作者报告，在其角色扮演评测中，使用 MRPrompt 的 Qwen3-8B 可达到所比较的大型闭源模型的表现。",
+    "evidence_ids": [
+      "E8041"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8041",
+    "paper_id": "P8041",
+    "problem": "仅凭已有互动历史，模型能否准确跟进用户偏好变化？",
+    "method": "用 PersonaMem 提供动态用户历史，在直接提示设置下要求模型选择最符合当前档案的回答。",
+    "condition_id": "CD8041",
+    "finding": "作者报告，所测前沿模型的总体准确率约为 50%。",
+    "evidence_ids": [
+      "E8042"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8042",
+    "paper_id": "P8042",
+    "problem": "让智能体从视听流建立长期记忆，能否改善长视频问答？",
+    "method": "M3-Agent 将实时视听输入组织为实体关联的情景和语义记忆，借助强化学习训练后与提示式智能体比较。",
+    "condition_id": "CD8042",
+    "finding": "相较论文最强提示基线，M3-Agent 在机器人视频、网络视频和 VideoMME-long 上的准确率报告值分别高出 6.7%、7.7% 和 5.3%。",
+    "evidence_ids": [
+      "E8043"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8043",
+    "paper_id": "P8043",
+    "problem": "记住多智能体曾如何协作，能否改善后续任务？",
+    "method": "用洞见、查询、交互三层图归档团队轨迹，检索高层经验和具体操作。",
+    "condition_id": "CD8043",
+    "finding": "作者在五个基准、三种基座和三种多智能体框架上测试，报告具身行动成功率及知识问答准确率最大改善分别为 20.89% 和 10.12%。",
+    "evidence_ids": [
+      "E8044"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8044",
+    "paper_id": "P8044",
+    "problem": "将行动历史压缩成图像能否降低推理成本？",
+    "method": "AgentOCR 把观察与动作渲染成图像，缓存可复用片段，并让智能体调整压缩率。",
+    "condition_id": "CD8044",
+    "finding": "在论文的 ALFWorld 和检索问答实验中，作者报告保留了文本智能体 95% 以上的表现，同时 token 用量降低超过 50%。",
+    "evidence_ids": [
+      "E8045"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8045",
+    "paper_id": "P8045",
+    "problem": "提前整理上下文能否把重复计算摊到多个相关问题？",
+    "method": "在问题到来前预计算有用信息，再让同一上下文的多个问题复用该结果。",
+    "condition_id": "CD8045",
+    "finding": "在 Multi-Query GSM-Symbolic 上，作者报告复用预计算后，每题平均开销可降至约原来的 1/2.5。",
+    "evidence_ids": [
+      "E8046"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8046",
+    "paper_id": "P8046",
+    "problem": "早期会话中的信息怎样用于后续开放域对话？",
+    "method": "构造人类跨会话聊天数据，比较标准编解码模型与检索或摘要回忆历史的方法。",
+    "condition_id": "CD8046",
+    "finding": "作者在其长程对话设置中发现，检索增强及摘要回忆方法优于所比较的标准编解码架构。",
+    "evidence_ids": [
+      "E8047"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8047",
+    "paper_id": "P8047",
+    "problem": "搜索智能体能否压缩历史而维持多轮检索效果？",
+    "method": "逐轮保留与问题相关的信息，用跨上下文 GRPO 训练，并与直接拼接历史的 ReAct 式方法比较。",
+    "condition_id": "CD8047",
+    "finding": "作者报告，MemSearcher 在论文采用的公开数据上优于历史拼接基线，同时多轮过程的 token 数近乎恒定。",
+    "evidence_ids": [
+      "E8048"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8048",
+    "paper_id": "P8048",
+    "problem": "对话规模较小时，全上下文和记忆检索的表现如何？",
+    "method": "在 ConvoMem 上比较直接提供全历史与 Mem0 等记忆 RAG 方案。",
+    "condition_id": "CD8048",
+    "finding": "对依赖多消息证据的困难样例，作者报告全上下文方案准确率为 70%–82%。其 Mem0 类方案在少于 150 次交互时报告值为 30%–45%。",
+    "evidence_ids": [
+      "E8049"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8049",
+    "paper_id": "P8049",
+    "problem": "更强模型形成的程序性经验能迁移给较弱模型吗？",
+    "method": "把任务轨迹提炼成操作步骤与脚本式抽象，持续修订，并测试跨模型转移程序记忆。",
+    "condition_id": "CD8049",
+    "finding": "在 TravelPlanner 和 ALFWorld 实验背景下，论文报告将较强模型整理的程序记忆交给较弱模型能改善其任务表现。",
+    "evidence_ids": [
+      "E8050"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  },
+  {
+    "claim_id": "C8050",
+    "paper_id": "P8050",
+    "problem": "源任务中的文字经验能否迁移到新任务？",
+    "method": "让模型自动整理并迁移源任务经验，在目标任务提示中加入转化后的经验。",
+    "condition_id": "CD8050",
+    "finding": "论文在 13 个数据集上评估，并报告经验迁移框架改善了所测 LLM 的任务表现。",
+    "evidence_ids": [
+      "E8051"
+    ],
+    "status": "Unresolved",
+    "cluster_id": null,
+    "created_at": "2026-11-28T11:51:33Z"
+  }
+]
